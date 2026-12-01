@@ -19,6 +19,8 @@ website:
             text: "🇮🇹 Italiano"
           - href: index.qmd
             text: "🇯🇵 日本語"
+  page-footer:
+            center: "© 2026 Ruca. All rights reserved."
 
 format:
   html:
