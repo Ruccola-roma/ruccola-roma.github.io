@@ -136,7 +136,7 @@ body.page-about {
   /* 白ベール（82%の白）と画像を1行で重ねる（確実に貫通する） */
   background-image: 
     linear-gradient(rgba(250, 250, 250, 0.2), rgba(250, 250, 250, 0.2)),
-    url('profilo.JPG') !important;
+    url('spagna.jpeg') !important;
   background-size: cover !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
@@ -176,8 +176,8 @@ body.page-about article {
 html:has(body.page-about),
 body.page-about {
   background-image: 
-    linear-gradient(rgba(250, 250, 250, 0.20), rgba(250, 250, 250, 0.82)),
-    url('profilo.JPG') !important;
+    linear-gradient(rgba(250, 250, 250, 0.20), rgba(250, 250, 250, 0.2)),
+    url('spagna.jpg') !important;
   background-size: cover !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;

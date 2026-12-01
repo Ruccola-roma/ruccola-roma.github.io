@@ -1,5 +1,14 @@
 ---
-title: "Profilo"
+title: "Profile"
+image: 4367.jpeg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: journal-text
+      text: note
+      href: https://note.com/rucolino
 title-block-banner: "#243342"
 body-classes: "page-about"
 toc: false

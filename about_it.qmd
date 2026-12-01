@@ -1,5 +1,14 @@
 ---
 title: "Profilo"
+image: 4367.jpeg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: journal-text
+      text: note
+      href: https://note.com/rucolino
 title-block-banner: "#243342"
 body-classes: "page-about"
 ---
@@ -24,4 +33,6 @@ Preparare il caffè al mattino, tessere parole. 
 Ci sono senz'altro cose che, a mia insaputa, mi salvano. 
 
 Dimenticare un po', ricordare un po', per cercare di restare il più possibile serena.
+
+Ti porto a Roma con i miei occhietti !
 :::
