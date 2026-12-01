@@ -30,5 +30,3 @@ toc: false
 
 <br>
 :::
-
-<a href="about_it.html">🇮🇹 Versione italiana</a>

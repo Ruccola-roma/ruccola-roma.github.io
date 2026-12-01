@@ -197,6 +197,142 @@ body {
 
 
 </main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const links = document.querySelectorAll(".navbar .nav-link, .navbar .dropdown-item");
+
+  function isPostsPage(path) {
+    return path.endsWith("/posts.html") || path.includes("/posts/");
+  }
+
+  function getBasePath(path) {
+    if (path.endsWith("/posts.html") || path.includes("/posts/")) {
+      return path.replace(/\/posts(\.html|\/.*)$/, "/");
+    }
+    return path.replace(/[^/]*$/, "");
+  }
+
+  function showItalianNotice(homeItUrl) {
+    const existing = document.getElementById("lang-notice-banner");
+    if (existing) existing.remove();
+
+    const banner = document.createElement("div");
+    banner.id = "lang-notice-banner";
+    banner.style.cssText = `
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      background: #2b2b2b;
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      font-size: 14px;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      max-width: 92vw;
+    `;
+
+    const textSpan = document.createElement("span");
+    textSpan.textContent = "Questi articoli sono disponibili solo in giapponese (a parte 'Il quadro del sogno'! Se vuoi leggerli in italiano, fallo sapere a Ruca.+* magari ci pensa😏"
+    
+    const homeBtn = document.createElement("button");
+    homeBtn.type = "button";
+    homeBtn.textContent = "Home IT";
+    homeBtn.style.cssText = `
+      background: #fff;
+      color: #2b2b2b;
+      border: none;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      white-space: nowrap;
+    `;
+
+    const closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.textContent = "✕";
+    closeBtn.setAttribute("aria-label", "Chiudi");
+    closeBtn.style.cssText = `
+      background: transparent;
+      color: #ccc;
+      border: none;
+      font-size: 15px;
+      cursor: pointer;
+      padding: 0 4px;
+    `;
+
+    banner.appendChild(textSpan);
+    banner.appendChild(homeBtn);
+    banner.appendChild(closeBtn);
+    document.body.appendChild(banner);
+
+    homeBtn.addEventListener("click", () => {
+      window.location.href = homeItUrl;
+    });
+
+    closeBtn.addEventListener("click", () => {
+      banner.remove();
+    });
+  }
+
+  function buildTargetUrl(targetLang) {
+    let path = window.location.pathname;
+    if (path.endsWith("/")) {
+      path += "index.html";
+    }
+
+    const basePath = getBasePath(path);
+
+    if (targetLang === "it") {
+      if (isPostsPage(path)) {
+        return {
+          url: basePath + "index_it.html",
+          isPosts: true
+        };
+      }
+
+      if (path.endsWith("/about.html") || path.endsWith("/about_it.html")) {
+        return { url: basePath + "about_it.html" + window.location.search + window.location.hash };
+      }
+
+      return { url: basePath + "index_it.html" + window.location.search + window.location.hash };
+    } else {
+      if (path.endsWith("/about_it.html") || path.endsWith("/about.html")) {
+        return { url: basePath + "about.html" + window.location.search + window.location.hash };
+      }
+      return { url: basePath + "index.html" + window.location.search + window.location.hash };
+    }
+  }
+
+  links.forEach((el) => {
+    const text = el.textContent || "";
+    if (text.includes("Italiano")) {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        const result = buildTargetUrl("it");
+        if (result.isPosts) {
+          showItalianNotice(result.url);
+        } else {
+          window.location.href = result.url;
+        }
+      });
+    } else if (text.includes("日本語")) {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        const result = buildTargetUrl("ja");
+        window.location.href = result.url;
+      });
+    }
+  });
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

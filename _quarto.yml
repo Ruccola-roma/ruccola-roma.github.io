@@ -1,11 +1,10 @@
 project:
   type: website
-  output-dir: docs    # ← この1行を追加した
+  output-dir: docs
 
 website:
   title: ""
   navbar:
-        
     left:
       - href: index.qmd
         text: HOME
@@ -26,13 +25,12 @@ format:
     theme: sandstone
     css: styles.css
     toc: true
-    mainfont: "Georgia"          # 本文：上品で読みやすいセリフ体
-    monofont: "Menlo, monospace"        # コードなど
+    mainfont: "Georgia"
+    monofont: "Menlo, monospace"
     favicon: favicon.png
     include-in-header:
       - text: |
           <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    include-after-body: lang-switch.html
 
 editor: visual
-
-    

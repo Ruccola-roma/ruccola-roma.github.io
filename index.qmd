@@ -1,5 +1,5 @@
 ---
-title: "Ruca | Saggi"
+title: "Rucaの書斎"
 title-block-banner: "#243342"
 title-block-banner-color: white 
 body-classes: "page-home"

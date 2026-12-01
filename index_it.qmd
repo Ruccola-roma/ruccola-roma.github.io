@@ -1,5 +1,5 @@
 ---
-title: "Ruca | Saggi"
+title: "Stanzetta di Ruca"
 title-block-banner: "#243342"
 title-block-banner-color: white
 body-classes: "page-home"
