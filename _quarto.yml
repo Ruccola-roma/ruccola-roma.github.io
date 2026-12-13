@@ -12,6 +12,8 @@ website:
         text: DIARIO
       - href: about.qmd
         text: PROFILO
+      - href: letture.qmd
+        text: LETTURE
     right:
       - text: "🌐 Lingua"
         menu:

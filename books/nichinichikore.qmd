@@ -1,0 +1,36 @@
+---
+title: "Ogni giorno è un buon giorno"     
+author: "ruca"
+date: "2026-12-13"                                   
+categories: [Saggio]
+---
+
+```{=html}
+<style>
+
+
+h1, h2, h3 {
+  color: #2c302e !important;
+}
+
+body {
+  background-image: none !important;
+  background-color: #fafafa !important;
+}
+
+</style>
+```
+
+![](/nichinichi.jpg){fig-align="center" width="15cm"}
+
+Uno dei miei preferiti !
+
+<br>
+
+È un essay della sua vita con la ceremonia del tè, è molto rilassante.
+
+<br>
+
+Mi fa sempre ricordare quanto sia importante vivere ogni singolo giorno come vorrei. <br>
+
+Sicuramente consiglierei leggerlo in giapponese che in italiano, non è cosi difficile come un libro scritto in giapponese moderno (Come Soseki).

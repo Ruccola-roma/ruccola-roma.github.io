@@ -90,6 +90,14 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     const basePath = getBasePath(path);
+    
+      // Letture pages
+    if (path.endsWith("/letture.html") || path.endsWith("/letture_it.html")) {
+    const file = targetLang === "it" ? "letture_it.html" : "letture.html";
+    return {
+      url: basePath + file + window.location.search + window.location.hash
+    };
+    }
 
     if (targetLang === "it") {
       if (isPostsPage(path)) {

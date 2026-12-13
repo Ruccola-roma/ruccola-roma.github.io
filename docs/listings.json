@@ -19,5 +19,17 @@
       "/posts/favorite_books/coffee0914.html",
       "/posts/favorite_books/book.html"
     ]
+  },
+  {
+    "listing": "/letture_it.html",
+    "items": [
+      "/books/nichinichikore.html"
+    ]
+  },
+  {
+    "listing": "/letture.html",
+    "items": [
+      "/books/nichinichikore.html"
+    ]
   }
 ]
