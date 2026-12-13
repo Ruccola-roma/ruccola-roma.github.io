@@ -1,0 +1,46 @@
+---
+title: "Diario di un buon giorno - Vivere come stagione"     
+author: "ruca"
+date: "2026-12-13"                                   
+categories: [Saggio]
+---
+
+```{=html}
+<style>
+
+
+h1, h2, h3 {
+  color: #2c302e !important;
+}
+
+body {
+  background-image: none !important;
+  background-color: #fafafa !important;
+}
+
+</style>
+```
+
+![](/koujitsu.jpg){fig-alt="Rokko, 2024" fig-align="center" width="15cm"}
+
+*Koujitsunikki Kisetsu no youni ikiru - Morishita Noriko*
+
+<br>
+
+Non c'è ancora la versione italiana forse ...
+
+<br>
+
+È il seguito di "Ogni giorno è un buon giorno"
+
+<br>
+
+Il tema è cogliere l'attimo fuggente.
+
+Viviamo immersi in una moltitudine di "stagioni".
+
+Nella cerimonia del tè, il tempo è scandito dai ventiquattro periodi solari (*nijūshi sekki*).
+
+<br>
+
+Tanti fiori e tanti tipi di wagashi (dolce giapponese), potete conoscere !

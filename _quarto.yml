@@ -10,10 +10,11 @@ website:
         text: HOME
       - href: posts.qmd
         text: DIARIO
-      - href: about.qmd
-        text: PROFILO
       - href: letture.qmd
         text: LETTURE
+      - href: about.qmd
+        text: PROFILO
+     
     right:
       - text: "🌐 Lingua"
         menu:

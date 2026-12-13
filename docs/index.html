@@ -117,6 +117,10 @@ background: #243342;
 <span class="menu-text">DIARIO</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./letture.html"> 
+<span class="menu-text">LETTURE</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
 <span class="menu-text">PROFILO</span></a>
   </li>  
@@ -175,8 +179,7 @@ background: #243342;
 
 
 <div class="hero-text" style="color: white; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-<p>言葉と珈琲、街の陰翳。</p>
-<p>ローマの白い部屋から日々の思索と記憶</p>
+<p>海の似合うように</p>
 <p>すこやかに流離う</p>
 </div>
 <p><br></p>
@@ -280,6 +283,14 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     const basePath = getBasePath(path);
+    
+      // Letture pages
+    if (path.endsWith("/letture.html") || path.endsWith("/letture_it.html")) {
+    const file = targetLang === "it" ? "letture_it.html" : "letture.html";
+    return {
+      url: basePath + file + window.location.search + window.location.hash
+    };
+    }
 
     if (targetLang === "it") {
       if (isPostsPage(path)) {

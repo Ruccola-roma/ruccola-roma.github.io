@@ -23,12 +23,14 @@
   {
     "listing": "/letture_it.html",
     "items": [
+      "/books/koujitsunikki.html",
       "/books/nichinichikore.html"
     ]
   },
   {
     "listing": "/letture.html",
     "items": [
+      "/books/koujitsunikki.html",
       "/books/nichinichikore.html"
     ]
   }
