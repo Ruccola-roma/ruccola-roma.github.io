@@ -9,6 +9,9 @@ about:
     - icon: journal-text
       text: note
       href: https://note.com/rucolino
+    - icon: github
+      text: Casa Rôux
+      href: https://ruccola-roma.github.io/Roux_Coffee/ 
 title-block-banner: "#243342"
 body-classes: "page-about"
 toc: false
@@ -37,5 +40,6 @@ toc: false
 
 <br>
 
-<br>
+<br>\
+コーヒヲタクサイトは、下のリンクへ
 :::

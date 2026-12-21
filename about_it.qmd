@@ -9,6 +9,9 @@ about:
     - icon: journal-text
       text: note
       href: https://note.com/rucolino
+    - icon: github
+      text: Casa Rôux
+      href: https://ruccola-roma.github.io/Roux_Coffee/ 
 title-block-banner: "#243342"
 body-classes: "page-about"
 ---
@@ -35,4 +38,7 @@ Ci sono senz'altro cose che, a mia insaputa, mi salvano. 
 Dimenticare un po', ricordare un po', per cercare di restare il più possibile serena.
 
 Ti porto a Roma con i miei occhietti !
+
+\
+Per il mio sito di Coffeegeek, clicca qui sotto ↓
 :::
